@@ -7,8 +7,8 @@ sops_version: latest
 
 # Define where to download sops package url
 # Default: use local system path defined in Ansible vars/*.yml
-sops_pkg_url: "{{ default_sops_pkg_url }}"
+sops_pkg_url: "{{ _default_sops_pkg_url }}"
 
 # Define where to install sops binary
 # Default: use local system path defined in Ansible vars/*.yml
-sops_bin_directory: "{{ default_sops_bin_directory }}"
+sops_bin_directory: "{{ _default_sops_bin_directory }}"
