@@ -23,4 +23,6 @@
   ansible.windows.win_get_url:
     url: "{{ sops_pkg_url }}"
     dest: "{{ sops_bin_directory }}sops.exe"
+    checksum_url: "{{ sops_checksum_url if sops_checksum_verify else omit }}"
+    checksum_algorithm: "{{ 'sha256' if sops_checksum_verify else omit }}"
     force: false

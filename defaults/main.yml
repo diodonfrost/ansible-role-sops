@@ -12,3 +12,11 @@ sops_pkg_url: "{{ _default_sops_pkg_url }}"
 # Define where to install sops binary
 # Default: use local system path defined in Ansible vars/*.yml
 sops_bin_directory: "{{ _default_sops_bin_directory }}"
+
+# Enable SHA256 checksum verification of the downloaded binary
+# Default: true
+sops_checksum_verify: true
+
+# Define the URL of the checksums file used to verify the downloaded binary
+# Default: use the URL defined in Ansible vars/main.yml
+sops_checksum_url: "{{ _default_sops_checksum_url }}"
