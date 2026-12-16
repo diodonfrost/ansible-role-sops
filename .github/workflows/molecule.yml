@@ -30,7 +30,7 @@ jobs:
           - alpine:latest
         sops_version:
           - latest
-          - v3.7.3
+          - v3.8.1
 
     steps:
       - name: Checkout repository
