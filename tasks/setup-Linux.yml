@@ -22,5 +22,5 @@
     url: "{{ sops_pkg_url }}"
     dest: "{{ sops_bin_directory }}/sops"
     checksum: "{{ ('sha256:' + sops_checksum_url) if sops_checksum_verify | bool else omit }}"
-    mode: u+x,g+x,o+x
+    mode: "0755"
     force: false
