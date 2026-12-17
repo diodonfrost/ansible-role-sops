@@ -2,11 +2,11 @@
 - name: Windows | Get the latest published full release for the repository
   ansible.windows.win_uri:
     url: https://api.github.com/repos/getsops/sops/releases/latest
-    return_content: yes
+    return_content: true
     headers:
       user-agent: Mozilla/5.0
   register: sops_releases_index
-  check_mode: no
+  check_mode: false
   when: sops_version == 'latest'
 
 - name: Windows | Find the latest Sops version

@@ -2,9 +2,9 @@
 - name: Darwin | Get the latest published full release for the repository
   ansible.builtin.uri:
     url: https://api.github.com/repos/getsops/sops/releases/latest
-    return_content: yes
+    return_content: true
   register: sops_releases_index
-  check_mode: no
+  check_mode: false
   when: sops_version == "latest"
 
 - name: Darwin | Find the latest Sops version
