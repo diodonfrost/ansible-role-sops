@@ -12,3 +12,12 @@
         that:
           - sops_version_result.rc == 0
         success_msg: "All tests passed"
+      when: lookup('env', 'sops_version') == "latest"
+
+    - name: Linux | Verify commands outputs
+      ansible.builtin.assert:
+        that:
+          - sops_version_result.rc == 0
+          - lookup('env', 'sops_version') | regex_replace('^v', '') in sops_version_result.stdout
+        success_msg: "All tests passed"
+      when: lookup('env', 'sops_version') != "latest"
