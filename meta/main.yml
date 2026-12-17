@@ -2,7 +2,7 @@ galaxy_info:
   role_name: sops
   author: diodonfrost
   namespace: diodonfrost
-  description: Install and configure Mozzila Sops
+  description: Install getsops/sops
   license: Apache-2.0
   company: diodonfrost
 
@@ -49,7 +49,7 @@ galaxy_info:
   galaxy_tags:
     - system
     - packaging
-    - mozzila
+    - sops
     - security
 
 dependencies: []
