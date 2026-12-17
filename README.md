@@ -7,7 +7,7 @@ This role provide a compliance for install sops on your target host.
 
 ## Requirements
 
-None.
+This role requires ansible-core 2.19 or later, and the `ansible.windows` collection for Windows hosts.
 
 ## Role Variables
 
