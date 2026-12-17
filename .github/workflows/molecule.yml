@@ -29,8 +29,10 @@ jobs:
           - archlinux:latest
           - alpine:latest
         sops_version:
-          - latest
           - v3.8.1
+        include:
+          - image: ubuntu:26.04
+            sops_version: latest
 
     steps:
       - name: Checkout repository
