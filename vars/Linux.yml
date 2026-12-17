@@ -2,4 +2,4 @@
 _default_sops_pkg_url: >-
   https://github.com/getsops/sops/releases/download/{{ sops_version_to_install }}/sops-{{ sops_version_to_install }}.linux.{{
   _base_arch[ansible_facts['architecture']] }}
-_default_sops_bin_directory: /usr/local/bin/
+_default_sops_bin_directory: /usr/local/bin
