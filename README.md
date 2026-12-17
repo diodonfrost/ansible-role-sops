@@ -54,7 +54,7 @@ This is a sample playbook file for deploying the Ansible Galaxy sops role in a l
     - role: diodonfrost.sops
 ```
 
-This role can also install a specific version of sops.
+This role can also install a specific version of sops, given as a release tag.
 
 ```yaml
 ---
@@ -63,8 +63,10 @@ This role can also install a specific version of sops.
   roles:
     - role: diodonfrost.sops
       vars:
-        sops_version: v3.7.3
+        sops_version: v3.8.1
 ```
+
+The checksum verification needs sops v3.8.0 or later: set `sops_checksum_verify: false` to install an older version.
 
 ## Local Testing
 
