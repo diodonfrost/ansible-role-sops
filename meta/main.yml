@@ -3,9 +3,10 @@ galaxy_info:
   author: diodonfrost
   namespace: diodonfrost
   description: Install and configure Mozzila Sops
+  license: Apache-2.0
   company: diodonfrost
 
-  min_ansible_version: 2.5
+  min_ansible_version: "2.19"
 
   platforms:
     - name: EL
